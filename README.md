@@ -48,3 +48,33 @@ The demo serves RoBERTa-base only. The team's best model (DeBERTa-v3-large) and 
 ---
 
 ## Repo structure
+
+clarity-demo/
+
+├── app.py           # Gradio interface + inference
+
+├── requirements.txt
+
+└── README.md
+
+Model weights load from HF Hub at startup — no weights stored in this repo.
+
+---
+
+## Run locally
+
+```bash
+git clone https://github.com/erencebeci/clarity-semeval-demo
+cd clarity-semeval-demo
+pip install -r requirements.txt
+python app.py
+```
+
+Opens at `http://localhost:7860`.
+
+---
+
+## Main project
+
+Full training pipeline, all models, EDA, and ablation:
+**[github.com/erencebeci/clarity-semeval](https://github.com/erencebeci/clarity-semeval)**
